@@ -1,0 +1,39 @@
+# =========================
+# Node.js & React Native
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+
+# =========================
+# React Native (Android)
+# =========================
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+*.iml
+local.properties
+.idea/
+.gradle/
+
+# =========================
+# React Native (iOS)
+# =========================
+ios/Pods/
+ios/build/
+ios/Index/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# =========================
+# Công cụ Editor (VS Code)
+# =========================
+.vscode/
+
+# =========================
+# Hệ điều hành (Windows, macOS)
+# =========================
+.DS_Store
+Thumbs.db
